@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معاذ بارشيد | منتج سينمائي</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Cairo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { 400: '#5b8bfc', 500: '#5b8bfc', 600: '#5b8bfc' },
+                        darkBg: '#0b0f17',
+                        cardBg: '#131b2e',
+                        borderBg: '#1f293d'
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #0b0f17; color: #e2e8f0; }
+        .glass-panel { background: rgba(19, 27, 46, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .gold-gradient-text { background: linear-gradient(135deg, #FFF 0%, #facc15 50%, #ca8a04 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .gold-button { background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%); color: #000; font-weight: bold; }
+        .gold-button:hover { background: linear-gradient(135deg, #facc15 0%, #eab308 100%); box-shadow: 0 0 15px rgba(234, 179, 8, 0.4); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0b0f17; }
+        ::-webkit-scrollbar-thumb { background: #1f293d; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ca8a04; }
+    </style>
+</head>
+<body class="selection:bg-gold-500 selection:text-black">
+
+    <!-- Header Navigation -->
+    <header class="fixed top-0 left-0 w-full z-40 glass-panel border-b border-white/10 px-6 py-4 transition-all duration-300">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gold-500/10 border border-gold-500/40 flex items-center justify-center text-gold-400 font-bold text-xl">
+                    <i class="fa-solid fa-clapperboard"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-xl tracking-wide text-white">معاذ بارشيد</span>
+                    <span class="text-xs text-gold-400 font-medium">منتج </span>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+                <a href="#hero" class="hover:text-gold-400 transition-colors">الرئيسية</a>
+                <a href="#portfolio" class="hover:text-gold-400 transition-colors">معرض الأعمال</a>
+                <a href="#contact" class="hover:text-gold-400 transition-colors">تواصل معي</a>
+            </nav>
+
+            <a href="https://wa.me/966564366620" target="_blank" class="gold-button px-5 py-2.5 rounded-lg flex items-center gap-2 text-sm transition-all transform hover:scale-105">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>تواصل عبر الواتساب</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen pt-32 pb-20 px-6 flex items-center justify-center relative overflow-hidden">
+        <div class="absolute top-1/4 left-10 w-96 h-96 bg-gold-500/10 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-blue-600/10 rounded-full filter blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                معاذ بارشيد
+            </h1>
+            <p class="text-3xl md:text-6x1 font-bold gold-gradient-text mb-6">
+«أحوّل الأفكار إلى تجارب مرئية، وأقود تفاصيل الإنتاج من الرؤية إلى الشاشة.»    </p>
+
+            <p class="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto mb-16 leading-relaxed">
+منتج إعلامي بخبرة في الإنتاج التلفزيوني والسينمائي وإدارة المشاريع الإعلامية، أمتلك خبرة في قيادة فرق العمل وإدارة مختلف مراحل الإنتاج من التخطيط وحتى التنفيذ والتسليم.
+
+أجمع بين الرؤية الإبداعية والمهارة الإنتاجية لتحويل الأفكار إلى تجارب مرئية، مع الاهتمام بأدق التفاصيل وصناعة أعمال تترك أثرًا لدى الجمهور.   </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-5">
+                <a href="#portfolio" class="gold-button px-8 py-4 rounded-xl text-lg font-bold flex items-center gap-3 transition-all transform hover:-translate-y-1">
+                    <i class="fa-solid fa-play"></i>
+                    <span>استعرض الأعمال </span>
+                </a>
+                <a href="https://wa.me/966564366620" target="_blank" class="glass-panel px-8 py-4 rounded-xl text-lg font-bold text-white hover:border-gold-500/50 transition-all flex items-center gap-3">
+                    <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+                    <span>تواصل مباشر</span>
+                </a>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20">
+                <div class="glass-panel p-6 rounded-2xl text-center border border-white/5">
+                    <div class="text-4xl font-black text-gold-400 mb-2">+7</div>
+                    <div class="text-sm text-gray-400">سنوات الخبرة </div>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl text-center border border-white/5">
+                    <div class="text-4xl font-black text-gold-400 mb-2">+20</div>
+                    <div class="text-sm text-gray-400">البرامج التفزيونية</div>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl text-center border border-white/5">
+                    <div class="text-4xl font-black text-gold-400 mb-2">+10</div>
+                    <div class="text-sm text-gray-400">الأفلام والإعلانات</div>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl text-center border border-white/5">
+                    <div class="text-4xl font-black text-gold-400 mb-2">100%</div>
+                    <div class="text-sm text-gray-400">التزام بالجودة والمواعيد</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 px-6 relative bg-black/40">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-4">معرض الأعمال </h2>
+                <p class="text-gray-400 text-lg">مجموعة من الأفلام القصيرة، الأفلام الوثائقية، والبرامج التلفزيونية</p>
+                
+                <!-- Category Filters 
+                <div id="category-filters" class="flex flex-wrap items-center justify-center gap-3 mt-8">
+                    <button class="filter-btn active px-6 py-2.5 rounded-full text-sm font-semibold glass-panel text-gold-400 border-gold-500/50" onclick="filterProjects('all', this)">الكل</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-sm font-semibold glass-panel text-gray-400 hover:text-white" onclick="filterProjects('برامج تلفزيونية', this)">برامج تلفزيونية</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-sm font-semibold glass-panel text-gray-400 hover:text-white" onclick="filterProjects('وثائقيات', this)">وثائقيات</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-sm font-semibold glass-panel text-gray-400 hover:text-white" onclick="filterProjects('تقارير وتغطيات', this)">تقارير وتغطيات</button>
+                </div> -->
+            </div>
+
+            <!-- Projects Grid -->
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section id="skills" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">المؤشرات والتخصصات الإبداعية</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="glass-panel p-8 rounded-2xl border border-white/5">
+                    <h3 class="text-xl font-bold text-gold-400 mb-6 flex items-center gap-3">
+                        <i class="fa-solid fa-laptop-code"></i> مؤشرات الخبرة الإبداعية
+                    </h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between text-sm mb-2 font-bold">
+                                <span>إدارة الإنتاج</span>
+                                <span class="text-gold-400">100%</span>
+                            </div>
+                            <div class="w-full bg-gray-800 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gold-500 h-full rounded-full" style="width: 98%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2 font-bold">
+                                <span>الأفكار وكتابة السيناريو</span>
+                                <span class="text-gold-400">80%</span>
+                            </div>
+                            <div class="w-full bg-gray-800 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gold-500 h-full rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2 font-bold">
+                                <span>الإخــــراج</span>
+                                <span class="text-gold-400">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-800 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-gold-500 h-full rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl border border-white/5">
+                    <h3 class="text-xl font-bold text-gold-400 mb-6 flex items-center gap-3">
+                        <i class="fa-solid fa-sliders"></i> التخصصات الإبداعية 
+                    </h3>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-gold-400"></i>
+                            <span>إدارة المشاريع الإنتاجية من التخطيط والتحضير إلى التنفيذ والتسليم</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-gold-400"></i>
+                            <span>تكوين وإدارة فرق الإنتاج وتوزيع المهام وفق احتياجات المشروع</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-gold-400"></i>
+                            <span>تخطيط ومتابعة الميزانيات والتفاوض لضبط التكاليف وتحقيق أفضل النتائج</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-gold-400"></i>
+                            <span>  إدارة مواقع التصوير والاستديوهات والتنسيق مع الفرق الفنية والمواهب</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 bg-black/50">
+        <div class="max-w-4xl mx-auto glass-panel p-10 md:p-14 rounded-3xl border border-gold-500/20 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">هل لديك مشروع أو فيلم أو إعلان؟</h2>
+            <p class="text-gray-300 text-lg mb-8">دعنا نعمل معاً لإنتاج محتوى بصري احترافي يناسب فكرتك .</p>
+
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 mb-10">
+                <a href="https://wa.me/966567906733" target="_blank" class="flex items-center gap-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 transition-all w-full md:w-auto px-8 justify-center">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <div class="text-right">
+                        <div class="text-xs text-gray-400">واتساب مباشر</div>
+                        <div class="font-bold dir-ltr">966564366620</div>
+                    </div>
+                </a>
+
+                <a href="mailto:moaz124680@gmail.com" class="flex items-center gap-4 p-4 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 hover:bg-gold-500/20 transition-all w-full md:w-auto px-8 justify-center">
+                    <i class="fa-solid fa-envelope text-2xl"></i>
+                    <div class="text-right">
+                        <div class="text-xs text-gray-400">البريد الإلكتروني</div>
+                        <div class="font-bold">moaz124680@gmail.com</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4">
+        <div class="relative w-full max-w-5xl aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl">
+            <button onclick="closeVideoModal()" class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-black/60 text-white hover:bg-gold-500 hover:text-black flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div id="modal-video-container" class="w-full h-full"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-white/10 text-center text-gray-500 text-sm">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div>© 2026 معاذ بارشيد - جميع الحقوق محفوظة</div>
+            
+        </div>
+    </footer>
+
+ <!--   <script>
+    
+
+        function extractYoutubeId(url) {
+            const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
+            const match = url.match(regExp);
+            return (match && match[2].length === 11) ? match[2] : null;
+        }
+
+        function renderProjects(filterCategory = 'all') {
+            const grid = document.getElementById('projects-grid');
+            grid.innerHTML = '';
+
+            const filtered = filterCategory === 'all' 
+                ? projects 
+                : projects.filter(p => p.category === filterCategory);
+
+            filtered.forEach(proj => {
+                const ytid = extractYoutubeId(proj.youtubeUrl);
+                const thumb = proj.thumb || (ytid ? `https://img.youtube.com/vi/${ytid}/hqdefault.jpg` : '');
+
+                const card = document.createElement('div');
+                card.className = 'glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-gold-500/40 transition-all duration-300 flex flex-col';
+                card.innerHTML = `
+                    <div class="relative aspect-video overflow-hidden cursor-pointer" onclick="openVideoModal('${proj.youtubeUrl}')">
+                        <img src="${thumb}" alt="${proj.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                            <div class="w-14 h-14 rounded-full bg-gold-500/90 text-black flex items-center justify-center text-xl font-bold shadow-lg transform group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-play ml-1"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-gold-400 transition-colors">${proj.title}</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-4">${proj.desc || ''}</p>
+                        </div>
+                        <button onclick="openVideoModal('${proj.youtubeUrl}')" class="text-gold-400 text-sm font-bold flex items-center gap-2 hover:underline">
+                            <span>مشاهدة العمل</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterProjects(cat, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('active', 'text-gold-400', 'border-gold-500/50');
+                b.classList.add('text-gray-400');
+            });
+            btn.classList.add('active', 'text-gold-400', 'border-gold-500/50');
+            btn.classList.remove('text-gray-400');
+            renderProjects(cat);
+        }
+
+        function openVideoModal(url) {
+            const ytid = extractYoutubeId(url);
+            if (!ytid) return;
+            const container = document.getElementById('modal-video-container');
+            container.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${ytid}?autoplay=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+            document.getElementById('video-modal').classList.remove('hidden');
+            document.getElementById('video-modal').classList.add('flex');
+        }
+
+        function closeVideoModal() {
+            document.getElementById('modal-video-container').innerHTML = '';
+            document.getElementById('video-modal').classList.add('hidden');
+            document.getElementById('video-modal').classList.remove('flex');
+        }
+
+        renderProjects();
+    </script> -->
+    
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyDi89v5QIBiaNGDBKGq5iuOVCx2JfpVVwM",
+    authDomain: "portfolio-5a8d2.firebaseapp.com",
+    projectId: "portfolio-5a8d2",
+    storageBucket: "portfolio-5a8d2.firebasestorage.app",
+    messagingSenderId: "265800022287",
+    appId: "1:265800022287:web:ad94347a94fc51163ae67a",
+    measurementId: "G-B1Y36LR146"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+  const projectsRef = db.collection("projects");
+
+  let projects = [];
+  let activeFilter = "all";
+
+  function extractYoutubeId(url = "") {
+    try {
+      const parsed = new URL(url);
+      let id = "";
+
+      if (parsed.hostname.includes("youtu.be")) {
+        id = parsed.pathname.split("/").filter(Boolean)[0] || "";
+      } else if (parsed.hostname.endsWith("youtube.com")) {
+        id = parsed.searchParams.get("v") || "";
+        if (!id) {
+          const parts = parsed.pathname.split("/").filter(Boolean);
+          if (["embed", "shorts", "live"].includes(parts[0])) {
+            id = parts[1] || "";
+          }
+        }
+      }
+
+      return /^[\w-]{11}$/.test(id) ? id : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function safeText(value = "") {
+    return String(value).replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+  }
+
+  function renderProjects(filterCategory = activeFilter) {
+    activeFilter = filterCategory;
+    const grid = document.getElementById("projects-grid");
+    grid.innerHTML = "";
+
+    const filtered = filterCategory === "all"
+      ? projects
+      : projects.filter(p => p.category === filterCategory);
+
+    if (!filtered.length) {
+      grid.innerHTML = `
+        <p class="col-span-full text-center text-gray-400 py-10">
+          لا توجد مشاريع منشورة حاليًا.
+        </p>`;
+      return;
+    }
+
+    filtered.forEach(proj => {
+      const url = String(proj.youtubeUrl || "");
+      const title = safeText(proj.title || "مشروع");
+      const desc = safeText(proj.desc || "");
+      const ytid = extractYoutubeId(url);
+      const thumb = proj.thumb || (
+        ytid ? `https://img.youtube.com/vi/${ytid}/hqdefault.jpg` : ""
+      );
+
+      const card = document.createElement("div");
+      card.className =
+        "glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-gold-500/40 transition-all duration-300 flex flex-col";
+
+      card.innerHTML = `
+        <div class="relative aspect-video overflow-hidden ${
+          ytid ? "cursor-pointer" : ""
+        }" ${ytid ? `data-video="${safeText(url)}"` : ""}>
+          <img src="${safeText(thumb)}" alt="${title}"
+               loading="lazy"
+               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+            <div class="w-14 h-14 rounded-full bg-yellow-500/90 text-black flex items-center justify-center text-xl">
+              <i class="fa-solid fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="p-6 flex-1">
+          <h3 class="text-xl font-bold text-white mb-2">${title}</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-4">${desc}</p>
+          ${
+            ytid
+              ? `<button type="button" data-video="${safeText(url)}"
+                   class="text-yellow-400 text-sm font-bold hover:underline">
+                   مشاهدة العمل ←
+                 </button>`
+              : ""
+          }
+        </div>`;
+
+      grid.appendChild(card);
+    });
+
+    grid.querySelectorAll("[data-video]").forEach(element => {
+      element.addEventListener("click", () => {
+        openVideoModal(element.dataset.video);
+      });
+    });
+  }
+
+  function filterProjects(category, btn) {
+    document.querySelectorAll(".filter-btn").forEach(button => {
+      button.classList.remove("active", "text-gold-400", "border-gold-500/50");
+      button.classList.add("text-gray-400");
+    });
+
+    if (btn) {
+      btn.classList.add("active", "text-gold-400", "border-gold-500/50");
+      btn.classList.remove("text-gray-400");
+    }
+
+    renderProjects(category);
+  }
+
+  function openVideoModal(url) {
+    const ytid = extractYoutubeId(url);
+    if (!ytid) return;
+
+    const container = document.getElementById("modal-video-container");
+    container.innerHTML = "";
+
+    const iframe = document.createElement("iframe");
+    iframe.className = "w-full h-full";
+    iframe.src = `https://www.youtube.com/embed/${ytid}?autoplay=1`;
+    iframe.title = "مشاهدة المشروع";
+    iframe.allow =
+      "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    iframe.allowFullscreen = true;
+
+    container.appendChild(iframe);
+
+    document.getElementById("video-modal").classList.remove("hidden");
+    document.getElementById("video-modal").classList.add("flex");
+  }
+
+  function closeVideoModal() {
+    document.getElementById("modal-video-container").innerHTML = "";
+    document.getElementById("video-modal").classList.add("hidden");
+    document.getElementById("video-modal").classList.remove("flex");
+  }
+
+  projectsRef.onSnapshot(snapshot => {
+    projects = snapshot.docs.map(doc => ({
+      id: doc.id,
+      ...doc.data()
+    }));
+
+    projects.sort((a, b) =>
+      (b.createdAt || 0) - (a.createdAt || 0)
+    );
+
+    renderProjects();
+  }, error => {
+    console.error("خطأ في تحميل المشاريع:", error);
+    document.getElementById("projects-grid").innerHTML = `
+      <p class="col-span-full text-center text-red-400 py-10">
+        تعذر تحميل المشاريع. تحقق من إعدادات Firebase وقواعد الوصول.
+      </p>`;
+  });
+</script>
+
+</body>
+</html>
